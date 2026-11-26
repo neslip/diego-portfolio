@@ -23,7 +23,7 @@ export const en: Dictionary = {
       "16+ years building software that has to keep working when things go wrong: payments, orders, shipments, and the data that connects them. Go and PHP in production.",
     primaryCta: "See cases",
     secondaryCta: "Contact",
-    cv: "Download CV",
+    cv: "Download Resume",
   },
   summary: {
     title: "Summary",
@@ -211,7 +211,7 @@ export const en: Dictionary = {
       { label: "LinkedIn", href: profile.linkedin },
       { label: "GitHub", href: profile.github },
     ],
-    cv: "Download CV (PDF)",
+    cv: "Download Resume (PDF)",
   },
   footer: {
     builtWith: "Built with Next.js and Tailwind CSS, deployed on Vercel.",
