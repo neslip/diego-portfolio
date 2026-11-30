@@ -1,10 +1,12 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { GoogleAnalytics } from "@next/third-parties/google";
 import { notFound } from "next/navigation";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { getDictionary, hasLocale, locales } from "@/content";
 import { profile } from "@/content/profile";
+import { analyticsEnabled, GA_MEASUREMENT_ID } from "@/lib/analytics";
 import { siteUrl } from "@/lib/site";
 import "../globals.css";
 
@@ -67,6 +69,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
         <SiteHeader locale={locale} dict={dict} />
         <main className="flex-1">{children}</main>
         <SiteFooter dict={dict} />
+        {analyticsEnabled && <GoogleAnalytics gaId={GA_MEASUREMENT_ID} />}
       </body>
     </html>
   );

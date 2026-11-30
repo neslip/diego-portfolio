@@ -32,6 +32,14 @@ pnpm lint
 pnpm build
 ```
 
+## Analytics
+
+The site loads Google Analytics 4 (measurement ID `G-1ABCDEF2GH`) through
+`@next/third-parties`. It is rendered only in production builds
+(`analyticsEnabled` in [`src/lib/analytics.ts`](src/lib/analytics.ts)), so
+local development does not send visits. To change the property, edit
+`GA_MEASUREMENT_ID` in that file.
+
 ## CV download
 
 Put the PDFs in `public/cv/` with these exact names:
