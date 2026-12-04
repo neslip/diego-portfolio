@@ -43,10 +43,10 @@ export const en: Dictionary = {
     title: "Stack",
     groups: [
       { label: "Core languages", items: ["Go", "PHP"] },
-      { label: "Additional experience", items: ["Java", "TypeScript"] },
+      { label: "Additional experience", items: ["Node.js", "Python", "Java", "TypeScript"] },
       {
         label: "Cloud and data",
-        items: ["AWS Lambda", "S3", "SNS/SQS", "DynamoDB", "PostgreSQL", "MySQL", "Redis"],
+        items: ["AWS Lambda", "S3", "SNS/SQS", "DynamoDB", "MongoDB", "PostgreSQL", "MySQL", "Redis"],
       },
       {
         label: "Delivery and operations",
